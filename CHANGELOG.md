@@ -1,6 +1,6 @@
 # @interop/ezcap Changelog
 
-## 7.9.1 - TBD
+## 7.9.1 - 2026-12-14
 
 ### Changed
 - Update to latest di core and related deps.
